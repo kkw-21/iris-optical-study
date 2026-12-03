@@ -10,3 +10,7 @@ Send iris.html as a file attachment. Recipients can download it and open it dire
 
 ## Symbols
 Open Iris-symbols.html for original-frame examples. symbols.json contains the per-frame label readings, pixel boxes, and printed coordinates. Labels are visible in the presentation. The original film is not needed to run or rebuild the page.
+
+## License
+
+The original Iris code and documentation are available under the [MIT License](LICENSE). Three.js is bundled under its own [MIT notice](THREE-LICENSE.txt). The reference-film crops in the symbol index retain their original rights and are excluded from the project license.
