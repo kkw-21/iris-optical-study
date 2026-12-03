@@ -1,0 +1,6656 @@
+{
+  "imageSize": [
+    1080,
+    1080
+  ],
+  "referenceFps": 30,
+  "notes": "Normalized OCR candidates. Short gaps in labels/coordinate pairs may be interpolated or carried from neighbors. Pixel boxes are [left,top,width,height], separate from printed X/Y values. F003\u2013007 include manually checked entries.",
+  "frames": [
+    {
+      "frame": 0,
+      "labels": [
+        {
+          "label": "BREACH-13769",
+          "textBox": [
+            268,
+            138,
+            147,
+            24
+          ],
+          "printedXY": [
+            "0.294",
+            "0.339"
+          ]
+        },
+        {
+          "label": "CIPHER-13771",
+          "textBox": [
+            523,
+            182,
+            145,
+            23
+          ],
+          "printedXY": [
+            "0.510",
+            "0.350"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            403,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.186",
+            "0.476"
+          ]
+        },
+        {
+          "label": "PROXY-13746",
+          "textBox": [
+            805,
+            578,
+            136,
+            24
+          ],
+          "printedXY": [
+            "0.774",
+            "0.557"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "labels": [
+        {
+          "label": "BREACH-13769",
+          "textBox": [
+            267,
+            138,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.294",
+            "0.338"
+          ]
+        },
+        {
+          "label": "CIPHER-13771",
+          "textBox": [
+            509,
+            184,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.510",
+            "0.351"
+          ]
+        },
+        {
+          "label": "PROXY-13746",
+          "textBox": [
+            807,
+            579,
+            135,
+            24
+          ],
+          "printedXY": [
+            "0.775",
+            "0.557"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "labels": [
+        {
+          "label": "BREACH-13769",
+          "textBox": [
+            267,
+            137,
+            148,
+            24
+          ],
+          "printedXY": [
+            "0.294",
+            "0.338"
+          ]
+        },
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            523,
+            0,
+            146,
+            17
+          ],
+          "printedXY": [
+            "0.530",
+            "0.265"
+          ]
+        },
+        {
+          "label": "CIPHER-13771",
+          "textBox": [
+            510,
+            180,
+            158,
+            28
+          ],
+          "printedXY": [
+            "0.510",
+            "0.351"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "labels": [
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            524,
+            0,
+            142,
+            18
+          ],
+          "printedXY": [
+            "0.530",
+            "0.264"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            405,
+            169,
+            21
+          ],
+          "printedXY": [
+            "0.184",
+            "0.476"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            445,
+            177,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.457",
+            "0.357"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "labels": [
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            524,
+            0,
+            142,
+            18
+          ],
+          "printedXY": [
+            "0.530",
+            "0.263"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            405,
+            169,
+            21
+          ],
+          "printedXY": [
+            "0.184",
+            "0.475"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            445,
+            177,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.457",
+            "0.357"
+          ]
+        },
+        {
+          "label": "FIREWALL-13778",
+          "textBox": [
+            573,
+            811,
+            168,
+            22
+          ],
+          "printedXY": [
+            "0.556",
+            "0.677"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "labels": [
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            524,
+            0,
+            142,
+            18
+          ],
+          "printedXY": [
+            "0.530",
+            "0.263"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            405,
+            169,
+            21
+          ],
+          "printedXY": [
+            "0.184",
+            "0.475"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            445,
+            177,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.457",
+            "0.357"
+          ]
+        },
+        {
+          "label": "FIREWALL-13778",
+          "textBox": [
+            573,
+            811,
+            168,
+            22
+          ],
+          "printedXY": [
+            "0.556",
+            "0.677"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "labels": [
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            524,
+            0,
+            142,
+            18
+          ],
+          "printedXY": [
+            "0.530",
+            "0.263"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            405,
+            169,
+            21
+          ],
+          "printedXY": [
+            "0.184",
+            "0.475"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            445,
+            177,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.457",
+            "0.357"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "labels": [
+        {
+          "label": "KERNEL-13798",
+          "textBox": [
+            524,
+            0,
+            142,
+            18
+          ],
+          "printedXY": [
+            "0.530",
+            "0.263"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            152,
+            405,
+            169,
+            21
+          ],
+          "printedXY": [
+            "0.184",
+            "0.475"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            445,
+            177,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.456",
+            "0.357"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "labels": [
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            436,
+            170,
+            122,
+            19
+          ],
+          "printedXY": [
+            "0.456",
+            "0.357"
+          ]
+        },
+        {
+          "label": "FIREWALL-13766",
+          "textBox": [
+            141,
+            394,
+            171,
+            22
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "FIREWALL-13814",
+          "textBox": [
+            348,
+            792,
+            175,
+            19
+          ],
+          "printedXY": [
+            "0.381",
+            "0.681"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "labels": [
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            411,
+            199,
+            135,
+            22
+          ],
+          "printedXY": [
+            "0.456",
+            "0.357"
+          ]
+        },
+        {
+          "label": "FIREWALL-13838",
+          "textBox": [
+            204,
+            232,
+            176,
+            20
+          ],
+          "printedXY": [
+            "0.241",
+            "0.390"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            735,
+            359,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.719",
+            "0.444"
+          ]
+        },
+        {
+          "label": "CIPHER-13831",
+          "textBox": [
+            477,
+            873,
+            144,
+            19
+          ],
+          "printedXY": null
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "labels": [
+        {
+          "label": "KERNEL-13834",
+          "textBox": [
+            640,
+            166,
+            148,
+            22
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            405,
+            229,
+            132,
+            22
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "PORT-13849",
+          "textBox": [
+            256,
+            460,
+            124,
+            19
+          ],
+          "printedXY": [
+            "0.274",
+            "0.500"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            739,
+            443,
+            133,
+            20
+          ],
+          "printedXY": [
+            "0.715",
+            "0.487"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "labels": [
+        {
+          "label": "PAYLOAD-13827",
+          "textBox": [
+            505,
+            137,
+            160,
+            24
+          ],
+          "printedXY": [
+            "0.486",
+            "0.323"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            420,
+            244,
+            172,
+            26
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            724,
+            443,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.715",
+            "0.487"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "labels": [
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            425,
+            262,
+            133,
+            20
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            138,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            710,
+            443,
+            137,
+            19
+          ],
+          "printedXY": [
+            "0.678",
+            "0.485"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            140,
+            122,
+            19
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            430,
+            275,
+            129,
+            19
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            700,
+            443,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.678",
+            "0.485"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 14,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            140,
+            122,
+            19
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            438,
+            284,
+            130,
+            20
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            694,
+            436,
+            134,
+            28
+          ],
+          "printedXY": [
+            "0.669",
+            "0.485"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 15,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            140,
+            122,
+            19
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            438,
+            292,
+            140,
+            24
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            686,
+            434,
+            134,
+            29
+          ],
+          "printedXY": [
+            "0.658",
+            "0.485"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            441,
+            298,
+            133,
+            20
+          ],
+          "printedXY": [
+            "0.438",
+            "0.895"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            683,
+            433,
+            134,
+            31
+          ],
+          "printedXY": [
+            "0.658",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 17,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            679,
+            438,
+            134,
+            28
+          ],
+          "printedXY": [
+            "0.658",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            675,
+            443,
+            135,
+            24
+          ],
+          "printedXY": [
+            "0.652",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            309,
+            487,
+            146,
+            19
+          ],
+          "printedXY": null
+        }
+      ]
+    },
+    {
+      "frame": 19,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            586,
+            140,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            674,
+            443,
+            135,
+            24
+          ],
+          "printedXY": [
+            "0.652",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 20,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            586,
+            140,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            672,
+            443,
+            135,
+            23
+          ],
+          "printedXY": [
+            "0.649",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 21,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            586,
+            140,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            672,
+            443,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.648",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 22,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            586,
+            140,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            672,
+            442,
+            134,
+            24
+          ],
+          "printedXY": [
+            "0.648",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 23,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            586,
+            140,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            444,
+            311,
+            127,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            670,
+            443,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.647",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            670,
+            443,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.647",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 25,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            670,
+            443,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.646",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 26,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            139,
+            123,
+            23
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            670,
+            444,
+            134,
+            21
+          ],
+          "printedXY": [
+            "0.646",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 27,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            585,
+            139,
+            121,
+            23
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            669,
+            444,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.646",
+            "0.486"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 28,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            451,
+            314,
+            121,
+            19
+          ],
+          "printedXY": [
+            "0.438",
+            "0.620"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            667,
+            444,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.645",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            317,
+            487,
+            144,
+            19
+          ],
+          "printedXY": [
+            "0.338",
+            "0.518"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 29,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            139,
+            123,
+            23
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            667,
+            443,
+            135,
+            22
+          ],
+          "printedXY": [
+            "0.645",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            316,
+            487,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.338",
+            "0.518"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 30,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            139,
+            123,
+            23
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            666,
+            444,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.644",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            317,
+            485,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.338",
+            "0.518"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 31,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            666,
+            444,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.644",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            313,
+            481,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.338",
+            "0.518"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 32,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            581,
+            137,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "TRACE-13835",
+          "textBox": [
+            662,
+            440,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.644",
+            "0.486"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            309,
+            477,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.340",
+            "0.518"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 33,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            138,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "PROXY-13854",
+          "textBox": [
+            248,
+            290,
+            135,
+            22
+          ],
+          "printedXY": [
+            "0.259",
+            "0.408"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            372,
+            446,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            417,
+            671,
+            123,
+            25
+          ],
+          "printedXY": [
+            "0.438",
+            "0.620"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 34,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            582,
+            138,
+            121,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            268,
+            330,
+            160,
+            22
+          ],
+          "printedXY": [
+            "0.299",
+            "0.440"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            457,
+            496,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            424,
+            666,
+            124,
+            19
+          ],
+          "printedXY": [
+            "0.444",
+            "0.614"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 35,
+      "labels": [
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            270,
+            333,
+            159,
+            24
+          ],
+          "printedXY": [
+            "0.299",
+            "0.440"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            502,
+            480,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            424,
+            666,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.443",
+            "0.614"
+          ]
+        },
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            584,
+            139,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.568",
+            "0.328"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 36,
+      "labels": [
+        {
+          "label": "PORT-13825",
+          "textBox": [
+            587,
+            140,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.572",
+            "0.329"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            295,
+            295,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.321",
+            "0.420"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            496,
+            471,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            425,
+            667,
+            127,
+            19
+          ],
+          "printedXY": [
+            "0.443",
+            "0.614"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 37,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            617,
+            140,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            386,
+            185,
+            162,
+            24
+          ],
+          "printedXY": [
+            "0.406",
+            "0.365"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            526,
+            451,
+            156,
+            23
+          ],
+          "printedXY": [
+            "0.544",
+            "0.502"
+          ]
+        },
+        {
+          "label": "NODE-13788",
+          "textBox": [
+            410,
+            623,
+            123,
+            23
+          ],
+          "printedXY": [
+            "0.428",
+            "0.591"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            488,
+            471,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 38,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            617,
+            141,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "TRACE-13847",
+          "textBox": [
+            719,
+            421,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.684",
+            "0.468"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            479,
+            471,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            394,
+            189,
+            160,
+            23
+          ],
+          "printedXY": [
+            "0.406",
+            "0.365"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 39,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            617,
+            141,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            403,
+            193,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.406",
+            "0.365"
+          ]
+        },
+        {
+          "label": "TRACE-13847",
+          "textBox": [
+            721,
+            424,
+            132,
+            14
+          ],
+          "printedXY": [
+            "0.684",
+            "0.468"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            469,
+            471,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 40,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            618,
+            143,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            409,
+            187,
+            172,
+            27
+          ],
+          "printedXY": [
+            "0.406",
+            "0.365"
+          ]
+        },
+        {
+          "label": "TRACE-13847",
+          "textBox": [
+            722,
+            417,
+            134,
+            23
+          ],
+          "printedXY": [
+            "0.685",
+            "0.468"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13844",
+          "textBox": [
+            460,
+            471,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.396",
+            "0.501"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 41,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            618,
+            143,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            411,
+            188,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.427",
+            "0.304"
+          ]
+        },
+        {
+          "label": "TRACE-13847",
+          "textBox": [
+            722,
+            421,
+            133,
+            20
+          ],
+          "printedXY": [
+            "0.685",
+            "0.468"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            496,
+            455,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.506",
+            "0.503"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 42,
+      "labels": [
+        {
+          "label": "EXPLOIT-13868",
+          "textBox": [
+            612,
+            135,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.340"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            405,
+            177,
+            160,
+            24
+          ],
+          "printedXY": [
+            "0.427",
+            "0.304"
+          ]
+        },
+        {
+          "label": "TRACE-13847",
+          "textBox": [
+            717,
+            418,
+            137,
+            20
+          ],
+          "printedXY": [
+            "0.684",
+            "0.468"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            479,
+            447,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.502"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 43,
+      "labels": [
+        {
+          "label": "PAYLOAD-13863",
+          "textBox": [
+            221,
+            188,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.233",
+            "0.354"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            524,
+            207,
+            179,
+            22
+          ],
+          "printedXY": [
+            "0.427",
+            "0.304"
+          ]
+        },
+        {
+          "label": "CIPHER-13855",
+          "textBox": [
+            319,
+            466,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.502"
+          ]
+        },
+        {
+          "label": "CIPHER-13879",
+          "textBox": [
+            331,
+            727,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.330",
+            "0.631"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 44,
+      "labels": [
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            735,
+            182,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.607",
+            "0.358"
+          ]
+        },
+        {
+          "label": "NODE-13872",
+          "textBox": [
+            278,
+            391,
+            124,
+            22
+          ],
+          "printedXY": [
+            "0.281",
+            "0.456"
+          ]
+        },
+        {
+          "label": "CIPHER-13879",
+          "textBox": [
+            273,
+            661,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.275",
+            "0.596"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            370,
+            237,
+            171,
+            22
+          ],
+          "printedXY": [
+            "0.427",
+            "0.304"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 45,
+      "labels": [
+        {
+          "label": "ROOTKIT-13852",
+          "textBox": [
+            217,
+            267,
+            163,
+            22
+          ],
+          "printedXY": [
+            "0.249",
+            "0.406"
+          ]
+        },
+        {
+          "label": "FIREWALL-13886",
+          "textBox": [
+            181,
+            620,
+            171,
+            20
+          ],
+          "printedXY": [
+            "0.204",
+            "0.583"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            614,
+            192,
+            133,
+            14
+          ],
+          "printedXY": [
+            "0.607",
+            "0.358"
+          ]
+        },
+        {
+          "label": "NODE-13884",
+          "textBox": [
+            568,
+            606,
+            124,
+            27
+          ],
+          "printedXY": [
+            "0.563",
+            "0.570"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 46,
+      "labels": [
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            612,
+            188,
+            140,
+            20
+          ],
+          "printedXY": [
+            "0.607",
+            "0.358"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            305,
+            520,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.330",
+            "0.537"
+          ]
+        },
+        {
+          "label": "NODE-13884",
+          "textBox": [
+            570,
+            612,
+            126,
+            20
+          ],
+          "printedXY": [
+            "0.564",
+            "0.579"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 47,
+      "labels": [
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            303,
+            520,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.329",
+            "0.537"
+          ]
+        },
+        {
+          "label": "TRACE-13907",
+          "textBox": [
+            330,
+            713,
+            138,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            612,
+            188,
+            140,
+            20
+          ],
+          "printedXY": [
+            "0.607",
+            "0.358"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 48,
+      "labels": []
+    },
+    {
+      "frame": 49,
+      "labels": []
+    },
+    {
+      "frame": 50,
+      "labels": [
+        {
+          "label": "TRACE-13919",
+          "textBox": [
+            311,
+            215,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.311",
+            "0.365"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            303,
+            512,
+            148,
+            27
+          ],
+          "printedXY": [
+            "0.342",
+            "0.534"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            614,
+            187,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.606",
+            "0.358"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 51,
+      "labels": [
+        {
+          "label": "TRACE-13919",
+          "textBox": [
+            322,
+            229,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.320",
+            "0.371"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            316,
+            512,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.342",
+            "0.534"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            607,
+            202,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.600",
+            "0.365"
+          ]
+        },
+        {
+          "label": "NODE-13884",
+          "textBox": [
+            643,
+            520,
+            132,
+            24
+          ],
+          "printedXY": [
+            "0.564",
+            "0.579"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 52,
+      "labels": []
+    },
+    {
+      "frame": 53,
+      "labels": []
+    },
+    {
+      "frame": 54,
+      "labels": []
+    },
+    {
+      "frame": 55,
+      "labels": []
+    },
+    {
+      "frame": 56,
+      "labels": []
+    },
+    {
+      "frame": 57,
+      "labels": []
+    },
+    {
+      "frame": 58,
+      "labels": []
+    },
+    {
+      "frame": 59,
+      "labels": []
+    },
+    {
+      "frame": 60,
+      "labels": []
+    },
+    {
+      "frame": 61,
+      "labels": [
+        {
+          "label": "CIPHER-13927",
+          "textBox": [
+            192,
+            163,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.217",
+            "0.346"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            97,
+            397,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.119",
+            "0.464"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            411,
+            465,
+            148,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            416,
+            843,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.708"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 62,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            137,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.262",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            93,
+            400,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.116",
+            "0.464"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            425,
+            460,
+            148,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            416,
+            846,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.708"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 63,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            135,
+            150,
+            24
+          ],
+          "printedXY": [
+            "0.262",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            93,
+            400,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.116",
+            "0.464"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            432,
+            460,
+            149,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            418,
+            848,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.708"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 64,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            137,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.257",
+            "0.322"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            94,
+            402,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.466"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            436,
+            458,
+            148,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            421,
+            851,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.708"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 65,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            259,
+            138,
+            146,
+            24
+          ],
+          "printedXY": [
+            "0.257",
+            "0.322"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            94,
+            405,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.466"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            852,
+            157,
+            19
+          ],
+          "printedXY": [
+            "0.437",
+            "0.708"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            438,
+            457,
+            148,
+            22
+          ],
+          "printedXY": null
+        }
+      ]
+    },
+    {
+      "frame": 66,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            259,
+            140,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.257",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            93,
+            405,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.114",
+            "0.466"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            441,
+            456,
+            148,
+            24
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            852,
+            157,
+            19
+          ],
+          "printedXY": [
+            "0.440",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 67,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            261,
+            138,
+            144,
+            22
+          ],
+          "printedXY": [
+            "0.257",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            94,
+            405,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.114",
+            "0.466"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            441,
+            458,
+            148,
+            24
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            852,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.440",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 68,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            260,
+            137,
+            147,
+            26
+          ],
+          "printedXY": [
+            "0.258",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            94,
+            405,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.466"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            441,
+            456,
+            148,
+            24
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            852,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.440",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 69,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            261,
+            138,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.258",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            96,
+            405,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.465"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            443,
+            458,
+            148,
+            20
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            425,
+            854,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.439",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            137,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.259",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            96,
+            403,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.465"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            442,
+            458,
+            148,
+            24
+          ],
+          "printedXY": null
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            854,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.438",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 71,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            138,
+            148,
+            19
+          ],
+          "printedXY": [
+            "0.250",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            96,
+            403,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.465"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            443,
+            458,
+            149,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            854,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.438",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 72,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            261,
+            135,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.250",
+            "0.321"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            91,
+            399,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.115",
+            "0.464"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            436,
+            451,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            416,
+            846,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 73,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            262,
+            133,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.253",
+            "0.320"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            93,
+            397,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.116",
+            "0.463"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            443,
+            451,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            414,
+            848,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.435",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 74,
+      "labels": [
+        {
+          "label": "BREACH-13925",
+          "textBox": [
+            251,
+            143,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.252",
+            "0.324"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            89,
+            407,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.113",
+            "0.468"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            447,
+            454,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            427,
+            849,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.444",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 75,
+      "labels": [
+        {
+          "label": "KERNEL-13930",
+          "textBox": [
+            93,
+            341,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.122",
+            "0.438"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            449,
+            453,
+            148,
+            25
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            436,
+            851,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.458",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 76,
+      "labels": [
+        {
+          "label": "KERNEL-13930",
+          "textBox": [
+            93,
+            344,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.120",
+            "0.440"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            451,
+            455,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            441,
+            851,
+            159,
+            21
+          ],
+          "printedXY": [
+            "0.456",
+            "0.709"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 77,
+      "labels": [
+        {
+          "label": "KERNEL-13930",
+          "textBox": [
+            89,
+            347,
+            149,
+            19
+          ],
+          "printedXY": [
+            "0.120",
+            "0.440"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            451,
+            455,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            444,
+            851,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.459",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 78,
+      "labels": [
+        {
+          "label": "KERNEL-13930",
+          "textBox": [
+            88,
+            345,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.120",
+            "0.441"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            446,
+            451,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            440,
+            846,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.460",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 79,
+      "labels": [
+        {
+          "label": "TRACE-13931",
+          "textBox": [
+            129,
+            316,
+            130,
+            20
+          ],
+          "printedXY": [
+            "0.137",
+            "0.415"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            94,
+            429,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.117",
+            "0.479"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            443,
+            454,
+            144,
+            17
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            441,
+            848,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.459",
+            "0.710"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 80,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            96,
+            416,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.119",
+            "0.472"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            118,
+            634,
+            124,
+            24
+          ],
+          "printedXY": [
+            "0.159",
+            "0.598"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            446,
+            453,
+            143,
+            21
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            432,
+            851,
+            157,
+            17
+          ],
+          "printedXY": [
+            "0.442",
+            "0.709"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 81,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            99,
+            407,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.120",
+            "0.467"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            115,
+            626,
+            123,
+            22
+          ],
+          "printedXY": [
+            "0.150",
+            "0.588"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            849,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.442",
+            "0.709"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            446,
+            453,
+            145,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 82,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            99,
+            397,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.120",
+            "0.462"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            110,
+            617,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.150",
+            "0.588"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            447,
+            453,
+            147,
+            24
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            416,
+            848,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.440",
+            "0.686"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 83,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            144,
+            402,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.161",
+            "0.465"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            149,
+            596,
+            124,
+            23
+          ],
+          "printedXY": [
+            "0.187",
+            "0.578"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            424,
+            805,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.440",
+            "0.686"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            450,
+            454,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 84,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            144,
+            400,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.161",
+            "0.465"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            151,
+            595,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.186",
+            "0.576"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            452,
+            455,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            421,
+            807,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.685"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 85,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            146,
+            399,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.163",
+            "0.463"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            452,
+            454,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            149,
+            595,
+            124,
+            19
+          ],
+          "printedXY": [
+            "0.186",
+            "0.576"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            421,
+            805,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.437",
+            "0.685"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 86,
+      "labels": [
+        {
+          "label": "ROOTKIT-13924",
+          "textBox": [
+            144,
+            396,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.164",
+            "0.463"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            447,
+            449,
+            144,
+            19
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            146,
+            587,
+            121,
+            22
+          ],
+          "printedXY": [
+            "0.187",
+            "0.575"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            414,
+            797,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.437",
+            "0.684"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 87,
+      "labels": [
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            659,
+            199,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.624",
+            "0.351"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            447,
+            451,
+            143,
+            17
+          ],
+          "printedXY": [
+            "0.465",
+            "0.504"
+          ]
+        },
+        {
+          "label": "PORT-13933",
+          "textBox": [
+            210,
+            559,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.187",
+            "0.575"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            432,
+            728,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.437",
+            "0.684"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 88,
+      "labels": [
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            571,
+            265,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.542",
+            "0.384"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            540,
+            366,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.514",
+            "0.437"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            449,
+            451,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.405",
+            "0.502"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            480,
+            631,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.494",
+            "0.596"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 89,
+      "labels": [
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            449,
+            452,
+            148,
+            20
+          ],
+          "printedXY": [
+            "0.405",
+            "0.502"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13936",
+          "textBox": [
+            600,
+            622,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.574",
+            "0.573"
+          ]
+        },
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            580,
+            300,
+            136,
+            20
+          ],
+          "printedXY": [
+            "0.542",
+            "0.384"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 90,
+      "labels": [
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            590,
+            334,
+            137,
+            20
+          ],
+          "printedXY": [
+            "0.560",
+            "0.421"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 91,
+      "labels": [
+        {
+          "label": "EXPLOIT-13940",
+          "textBox": [
+            521,
+            273,
+            157,
+            19
+          ],
+          "printedXY": [
+            "0.496",
+            "0.390"
+          ]
+        },
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            602,
+            350,
+            136,
+            20
+          ],
+          "printedXY": [
+            "0.560",
+            "0.421"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 92,
+      "labels": [
+        {
+          "label": "EXPLOIT-13940",
+          "textBox": [
+            520,
+            278,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.496",
+            "0.393"
+          ]
+        },
+        {
+          "label": "PROXY-13926",
+          "textBox": [
+            615,
+            366,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.583",
+            "0.438"
+          ]
+        },
+        {
+          "label": "CIPHER-13903",
+          "textBox": [
+            452,
+            455,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.405",
+            "0.502"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 93,
+      "labels": [
+        {
+          "label": "FIREWALL-13910",
+          "textBox": [
+            413,
+            432,
+            171,
+            19
+          ],
+          "printedXY": [
+            "0.430",
+            "0.491"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 94,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            485,
+            257,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.496",
+            "0.400"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13911",
+          "textBox": [
+            422,
+            441,
+            165,
+            19
+          ],
+          "printedXY": [
+            "0.444",
+            "0.494"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            655,
+            444,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.478"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 95,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            487,
+            261,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.496",
+            "0.400"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13911",
+          "textBox": [
+            429,
+            440,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.444",
+            "0.494"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            655,
+            446,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.619",
+            "0.479"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 96,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            485,
+            264,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.496",
+            "0.400"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13911",
+          "textBox": [
+            430,
+            429,
+            149,
+            31
+          ],
+          "printedXY": [
+            "0.444",
+            "0.494"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            656,
+            449,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.621",
+            "0.480"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 97,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            488,
+            268,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.405"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            659,
+            449,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.623",
+            "0.481"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 98,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            488,
+            268,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.405"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            659,
+            449,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.624",
+            "0.481"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 99,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            488,
+            270,
+            124,
+            19
+          ],
+          "printedXY": [
+            "0.497",
+            "0.405"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            659,
+            449,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.624",
+            "0.481"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 100,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            488,
+            270,
+            124,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.405"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            661,
+            449,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.624",
+            "0.481"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 101,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            480,
+            262,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.497",
+            "0.406"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13935",
+          "textBox": [
+            661,
+            446,
+            159,
+            27
+          ],
+          "printedXY": [
+            "0.625",
+            "0.481"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 102,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            487,
+            320,
+            122,
+            20
+          ],
+          "printedXY": [
+            "0.502",
+            "0.435"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 103,
+      "labels": [
+        {
+          "label": "NODE-13944",
+          "textBox": [
+            512,
+            327,
+            123,
+            22
+          ],
+          "printedXY": [
+            "0.523",
+            "0.438"
+          ]
+        },
+        {
+          "label": "BREACH-13937",
+          "textBox": [
+            317,
+            499,
+            148,
+            22
+          ],
+          "printedXY": [
+            "0.306",
+            "0.507"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            458,
+            589,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.338",
+            "0.554"
+          ]
+        },
+        {
+          "label": "CIPHER-13939",
+          "textBox": [
+            747,
+            505,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.742",
+            "0.531"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 104,
+      "labels": [
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            312,
+            549,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.338",
+            "0.554"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            521,
+            484,
+            187,
+            25
+          ],
+          "printedXY": [
+            "0.532",
+            "0.520"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            527,
+            648,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.516",
+            "0.594"
+          ]
+        },
+        {
+          "label": "CIPHER-13939",
+          "textBox": [
+            758,
+            553,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.751",
+            "0.555"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 105,
+      "labels": [
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            312,
+            576,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.336",
+            "0.567"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            521,
+            494,
+            173,
+            20
+          ],
+          "printedXY": [
+            "0.531",
+            "0.524"
+          ]
+        },
+        {
+          "label": "CIPHER-13939",
+          "textBox": [
+            763,
+            566,
+            147,
+            24
+          ],
+          "printedXY": [
+            "0.754",
+            "0.562"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            522,
+            664,
+            160,
+            21
+          ],
+          "printedXY": [
+            "0.516",
+            "0.594"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 106,
+      "labels": [
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            292,
+            581,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.319",
+            "0.570"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            549,
+            501,
+            171,
+            20
+          ],
+          "printedXY": [
+            "0.556",
+            "0.528"
+          ]
+        },
+        {
+          "label": "CIPHER-13939",
+          "textBox": [
+            761,
+            565,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.753",
+            "0.561"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            518,
+            681,
+            162,
+            20
+          ],
+          "printedXY": [
+            "0.507",
+            "0.610"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 107,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            370,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            281,
+            582,
+            160,
+            22
+          ],
+          "printedXY": [
+            "0.307",
+            "0.570"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            512,
+            688,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.502",
+            "0.613"
+          ]
+        },
+        {
+          "label": "CIPHER-13939",
+          "textBox": [
+            763,
+            567,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.753",
+            "0.561"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 108,
+      "labels": [
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            271,
+            577,
+            159,
+            27
+          ],
+          "printedXY": [
+            "0.298",
+            "0.568"
+          ]
+        },
+        {
+          "label": "PROXY-13808",
+          "textBox": [
+            470,
+            544,
+            174,
+            33
+          ],
+          "printedXY": [
+            "0.470",
+            "0.540"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            505,
+            688,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.495",
+            "0.613"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            700,
+            491,
+            165,
+            20
+          ],
+          "printedXY": [
+            "0.701",
+            "0.522"
+          ]
+        },
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            497,
+            371,
+            145,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 109,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            498,
+            372,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            714,
+            499,
+            157,
+            19
+          ],
+          "printedXY": [
+            "0.706",
+            "0.525"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 110,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            463,
+            562,
+            135,
+            22
+          ],
+          "printedXY": [
+            "0.464",
+            "0.553"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            716,
+            501,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.709",
+            "0.526"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 111,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            461,
+            560,
+            137,
+            27
+          ],
+          "printedXY": [
+            "0.462",
+            "0.554"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            719,
+            502,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.711",
+            "0.527"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 112,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            146,
+            19
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            461,
+            557,
+            137,
+            32
+          ],
+          "printedXY": [
+            "0.461",
+            "0.555"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            721,
+            505,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.712",
+            "0.528"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 113,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            462,
+            557,
+            137,
+            33
+          ],
+          "printedXY": [
+            "0.461",
+            "0.556"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            722,
+            505,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.713",
+            "0.528"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 114,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            721,
+            505,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.713",
+            "0.528"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            462,
+            564,
+            137,
+            26
+          ],
+          "printedXY": [
+            "0.461",
+            "0.556"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 115,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            496,
+            372,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.486",
+            "0.448"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            462,
+            571,
+            137,
+            20
+          ],
+          "printedXY": [
+            "0.461",
+            "0.556"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            721,
+            505,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.713",
+            "0.528"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 116,
+      "labels": [
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            491,
+            367,
+            144,
+            20
+          ],
+          "printedXY": [
+            "0.481",
+            "0.442"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            453,
+            563,
+            136,
+            23
+          ],
+          "printedXY": [
+            "0.460",
+            "0.556"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            700,
+            498,
+            173,
+            22
+          ],
+          "printedXY": [
+            "0.713",
+            "0.529"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 117,
+      "labels": [
+        {
+          "label": "EXPLOIT-13928",
+          "textBox": [
+            256,
+            549,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.289",
+            "0.555"
+          ]
+        },
+        {
+          "label": "BREACH-13961",
+          "textBox": [
+            488,
+            358,
+            146,
+            22
+          ],
+          "printedXY": [
+            "0.481",
+            "0.442"
+          ]
+        },
+        {
+          "label": "PROXY-13878",
+          "textBox": [
+            529,
+            491,
+            137,
+            22
+          ],
+          "printedXY": [
+            "0.580",
+            "0.518"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            742,
+            551,
+            159,
+            19
+          ],
+          "printedXY": [
+            "0.739",
+            "0.555"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 118,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            597,
+            369,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.601",
+            "0.460"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            304,
+            516,
+            170,
+            23
+          ],
+          "printedXY": [
+            "0.331",
+            "0.537"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            353,
+            683,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.340",
+            "0.609"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            721,
+            563,
+            162,
+            18
+          ],
+          "printedXY": [
+            "0.739",
+            "0.555"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 119,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            598,
+            370,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.602",
+            "0.461"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            315,
+            481,
+            172,
+            24
+          ],
+          "printedXY": [
+            "0.342",
+            "0.118"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            700,
+            575,
+            165,
+            16
+          ],
+          "printedXY": [
+            "0.739",
+            "0.555"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            344,
+            682,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.340",
+            "0.609"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            328,
+            498,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.351",
+            "0.526"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            336,
+            680,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.340",
+            "0.609"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            697,
+            573,
+            160,
+            27
+          ],
+          "printedXY": [
+            "0.739",
+            "0.555"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            596,
+            368,
+            136,
+            21
+          ],
+          "printedXY": [
+            "0.602",
+            "0.461"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 121,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            328,
+            491,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.351",
+            "0.522"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            331,
+            677,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.331",
+            "0.607"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            593,
+            367,
+            138,
+            20
+          ],
+          "printedXY": [
+            "0.598",
+            "0.458"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            692,
+            578,
+            160,
+            24
+          ],
+          "printedXY": [
+            "0.739",
+            "0.555"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 122,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            328,
+            485,
+            171,
+            20
+          ],
+          "printedXY": [
+            "0.351",
+            "0.522"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            328,
+            673,
+            159,
+            22
+          ],
+          "printedXY": [
+            "0.331",
+            "0.607"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            592,
+            363,
+            140,
+            20
+          ],
+          "printedXY": [
+            "0.594",
+            "0.454"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            688,
+            584,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.684",
+            "0.570"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 123,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            590,
+            359,
+            142,
+            23
+          ],
+          "printedXY": [
+            "0.594",
+            "0.454"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            331,
+            482,
+            171,
+            20
+          ],
+          "printedXY": [
+            "0.354",
+            "0.517"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            686,
+            584,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.681",
+            "0.571"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            325,
+            672,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.329",
+            "0.606"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 124,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            333,
+            480,
+            171,
+            20
+          ],
+          "printedXY": [
+            "0.355",
+            "0.516"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            325,
+            672,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.328",
+            "0.605"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            590,
+            359,
+            141,
+            20
+          ],
+          "printedXY": [
+            "0.594",
+            "0.454"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            684,
+            586,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.680",
+            "0.571"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 125,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            334,
+            477,
+            171,
+            22
+          ],
+          "printedXY": [
+            "0.356",
+            "0.515"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            589,
+            358,
+            137,
+            22
+          ],
+          "printedXY": [
+            "0.594",
+            "0.454"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            322,
+            670,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.328",
+            "0.605"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            681,
+            588,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.680",
+            "0.571"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 126,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            336,
+            476,
+            171,
+            22
+          ],
+          "printedXY": [
+            "0.357",
+            "0.514"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            320,
+            669,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.324",
+            "0.603"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            589,
+            355,
+            138,
+            22
+          ],
+          "printedXY": [
+            "0.594",
+            "0.454"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            678,
+            589,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.675",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 127,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            337,
+            477,
+            171,
+            19
+          ],
+          "printedXY": [
+            "0.357",
+            "0.513"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            321,
+            667,
+            159,
+            24
+          ],
+          "printedXY": [
+            "0.324",
+            "0.603"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            589,
+            356,
+            138,
+            22
+          ],
+          "printedXY": [
+            "0.590",
+            "0.450"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            678,
+            590,
+            160,
+            19
+          ],
+          "printedXY": [
+            "0.675",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 128,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            337,
+            477,
+            171,
+            19
+          ],
+          "printedXY": [
+            "0.357",
+            "0.513"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            321,
+            666,
+            159,
+            24
+          ],
+          "printedXY": [
+            "0.324",
+            "0.603"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            589,
+            355,
+            138,
+            22
+          ],
+          "printedXY": [
+            "0.590",
+            "0.450"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            680,
+            590,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.675",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 129,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            338,
+            476,
+            170,
+            19
+          ],
+          "printedXY": [
+            "0.357",
+            "0.512"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            320,
+            667,
+            159,
+            24
+          ],
+          "printedXY": [
+            "0.323",
+            "0.603"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            589,
+            354,
+            143,
+            26
+          ],
+          "printedXY": [
+            "0.590",
+            "0.450"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            680,
+            590,
+            159,
+            20
+          ],
+          "printedXY": [
+            "0.674",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 130,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            330,
+            466,
+            170,
+            21
+          ],
+          "printedXY": [
+            "0.357",
+            "0.512"
+          ]
+        },
+        {
+          "label": "EXPLOIT-13904",
+          "textBox": [
+            316,
+            664,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.323",
+            "0.603"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            582,
+            348,
+            132,
+            20
+          ],
+          "printedXY": [
+            "0.577",
+            "0.432"
+          ]
+        },
+        {
+          "label": "ROOTKIT-13948",
+          "textBox": [
+            669,
+            581,
+            160,
+            22
+          ],
+          "printedXY": [
+            "0.674",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 131,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            567,
+            314,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.577",
+            "0.432"
+          ]
+        },
+        {
+          "label": "PROXY-13950",
+          "textBox": [
+            527,
+            559,
+            133,
+            22
+          ],
+          "printedXY": [
+            "0.518",
+            "0.547"
+          ]
+        },
+        {
+          "label": "KERNEL-13978",
+          "textBox": [
+            760,
+            556,
+            146,
+            20
+          ],
+          "printedXY": [
+            "0.719",
+            "0.537"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            316,
+            456,
+            168,
+            19
+          ],
+          "printedXY": [
+            "0.357",
+            "0.512"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 132,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            301,
+            447,
+            166,
+            17
+          ],
+          "printedXY": [
+            "0.333",
+            "0.494"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            554,
+            295,
+            137,
+            20
+          ],
+          "printedXY": [
+            "0.564",
+            "0.421"
+          ]
+        },
+        {
+          "label": "PROXY-13950",
+          "textBox": [
+            532,
+            546,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.523",
+            "0.541"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            732,
+            520,
+            157,
+            20
+          ],
+          "printedXY": [
+            "0.715",
+            "0.531"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 133,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            548,
+            283,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.556",
+            "0.415"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            308,
+            436,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.333",
+            "0.494"
+          ]
+        },
+        {
+          "label": "PROXY-13950",
+          "textBox": [
+            515,
+            537,
+            135,
+            19
+          ],
+          "printedXY": [
+            "0.506",
+            "0.535"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            733,
+            532,
+            160,
+            22
+          ],
+          "printedXY": [
+            "0.715",
+            "0.531"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 134,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            540,
+            276,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.549",
+            "0.410"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            727,
+            540,
+            165,
+            20
+          ],
+          "printedXY": [
+            "0.715",
+            "0.531"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            246,
+            604,
+            133,
+            17
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            310,
+            432,
+            170,
+            21
+          ],
+          "printedXY": [
+            "0.333",
+            "0.494"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 135,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            541,
+            268,
+            134,
+            23
+          ],
+          "printedXY": [
+            "0.548",
+            "0.407"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            312,
+            427,
+            171,
+            22
+          ],
+          "printedXY": [
+            "0.337",
+            "0.490"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            730,
+            540,
+            162,
+            22
+          ],
+          "printedXY": [
+            "0.716",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            242,
+            606,
+            143,
+            22
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 136,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            543,
+            264,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.550",
+            "0.403"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            311,
+            427,
+            170,
+            19
+          ],
+          "printedXY": [
+            "0.334",
+            "0.488"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            739,
+            540,
+            159,
+            26
+          ],
+          "printedXY": [
+            "0.720",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            235,
+            607,
+            144,
+            22
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 137,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            545,
+            257,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.552",
+            "0.400"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            739,
+            542,
+            162,
+            20
+          ],
+          "printedXY": [
+            "0.724",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            232,
+            611,
+            148,
+            17
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            308,
+            424,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.334",
+            "0.488"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 138,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            548,
+            254,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.554",
+            "0.398"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            306,
+            422,
+            170,
+            20
+          ],
+          "printedXY": [
+            "0.329",
+            "0.485"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            742,
+            542,
+            162,
+            22
+          ],
+          "printedXY": [
+            "0.727",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            231,
+            611,
+            148,
+            19
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 139,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            548,
+            251,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.554",
+            "0.396"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            305,
+            421,
+            170,
+            21
+          ],
+          "printedXY": [
+            "0.328",
+            "0.485"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            744,
+            543,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.728",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            228,
+            612,
+            151,
+            20
+          ],
+          "printedXY": [
+            "0.289",
+            "0.572"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 140,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            303,
+            418,
+            170,
+            24
+          ],
+          "printedXY": [
+            "0.327",
+            "0.484"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            226,
+            612,
+            154,
+            22
+          ],
+          "printedXY": [
+            "0.236",
+            "0.573"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            548,
+            248,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.554",
+            "0.395"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            745,
+            543,
+            162,
+            23
+          ],
+          "printedXY": [
+            "0.729",
+            "0.542"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 141,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            551,
+            248,
+            135,
+            20
+          ],
+          "printedXY": [
+            "0.556",
+            "0.394"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            303,
+            418,
+            172,
+            25
+          ],
+          "printedXY": [
+            "0.326",
+            "0.484"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            747,
+            543,
+            162,
+            20
+          ],
+          "printedXY": [
+            "0.731",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            224,
+            611,
+            155,
+            22
+          ],
+          "printedXY": [
+            "0.233",
+            "0.573"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 142,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            551,
+            246,
+            135,
+            23
+          ],
+          "printedXY": [
+            "0.556",
+            "0.394"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            303,
+            418,
+            172,
+            25
+          ],
+          "printedXY": [
+            "0.326",
+            "0.484"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            747,
+            543,
+            162,
+            20
+          ],
+          "printedXY": [
+            "0.731",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            224,
+            611,
+            155,
+            22
+          ],
+          "printedXY": [
+            "0.283",
+            "0.573"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 143,
+      "labels": [
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            303,
+            418,
+            172,
+            25
+          ],
+          "printedXY": [
+            "0.326",
+            "0.484"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            224,
+            611,
+            155,
+            22
+          ],
+          "printedXY": [
+            "0.283",
+            "0.573"
+          ]
+        },
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            551,
+            246,
+            135,
+            23
+          ],
+          "printedXY": [
+            "0.556",
+            "0.394"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            749,
+            543,
+            160,
+            20
+          ],
+          "printedXY": [
+            "0.731",
+            "0.542"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 144,
+      "labels": [
+        {
+          "label": "PROXY-13962",
+          "textBox": [
+            551,
+            246,
+            135,
+            23
+          ],
+          "printedXY": [
+            "0.556",
+            "0.394"
+          ]
+        },
+        {
+          "label": "FIREWALL-13958",
+          "textBox": [
+            303,
+            418,
+            170,
+            23
+          ],
+          "printedXY": [
+            "0.325",
+            "0.484"
+          ]
+        },
+        {
+          "label": "PAYLOAD-13971",
+          "textBox": [
+            747,
+            543,
+            162,
+            20
+          ],
+          "printedXY": [
+            "0.731",
+            "0.542"
+          ]
+        },
+        {
+          "label": "KERNEL-13918",
+          "textBox": [
+            223,
+            611,
+            157,
+            22
+          ],
+          "printedXY": [
+            "0.292",
+            "0.573"
+          ]
+        }
+      ]
+    }
+  ]
+}

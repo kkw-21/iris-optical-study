@@ -1,0 +1,1 @@
+{"name":"iris-optical-study","version":"1.0.0","private":true,"scripts":{"build":"esbuild scene.js --bundle --minify --format=iife --global-name=OpticalScene --outfile=renderer.js && python3 build.py"},"dependencies":{"three":"0.180.0"},"devDependencies":{"esbuild":"0.25.12"}}
